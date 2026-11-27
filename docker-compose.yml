@@ -1,6 +1,6 @@
 services:
   ergo:
-    image: ergoplatform/ergo:v6.0.8
+    image: ergoplatform/ergo@sha256:83a58d1b48fa5a8b6412b99c1cb6ea34777039803eaf14b22be426cc4f3429aa
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai

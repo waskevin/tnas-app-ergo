@@ -7,7 +7,7 @@ TOS 应用仓库说明：Ergo 的容器化部署与应用中心打包准备。
 Ergo 是一个可在自有 NAS 上运行的容器应用。
 
 - 上游项目：https://ergo.chat/
-- Docker 镜像：ergoplatform/ergo:v6.0.8
+- Docker 镜像：ergoplatform/ergo@sha256:83a58d1b
 - 项目仓库：https://github.com/waskevin/tnas-app-ergo
 
 ## 双架构支持
@@ -17,12 +17,12 @@ Ergo 是一个可在自有 NAS 上运行的容器应用。
 - linux/amd64（x86_64）
 - linux/arm64（aarch64）
 
-镜像版本固定为 v6.0.8，不使用 latest。发布前应分别在 amd64 与 arm64 节点完成镜像拉取和启动检查。
+镜像按内容摘要固定为 sha256-83a58d1b，不使用 latest。
 
 ## Docker 运行示例
 
 ```bash
-docker run -d --name ergo --restart unless-stopped -e TZ=Asia/Shanghai ergoplatform/ergo:v6.0.8
+docker run -d --name ergo --restart unless-stopped -e TZ=Asia/Shanghai ergoplatform/ergo@sha256:83a58d1b
 ```
 
 如应用提供 Web UI，请根据上游文档和镜像暴露端口配置 TOS 应用端口映射；不要直接复用系统保留端口。数据目录应映射到 NAS 应用数据目录，以便升级和备份。

@@ -1,8 +1,8 @@
 {
   "name": "Ergo",
   "source": "https://ergo.chat/",
-  "docker_image": "ergoplatform/ergo:v6.0.8",
-  "version": "v6.0.8",
+  "docker_image": "ergoplatform/ergo@sha256:83a58d1b48fa5a8b6412b99c1cb6ea34777039803eaf14b22be426cc4f3429aa",
+  "version": "sha256-83a58d1b",
   "repository": "https://github.com/waskevin/tnas-app-ergo",
   "architectures": [
     "linux/amd64",
