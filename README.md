@@ -47,7 +47,6 @@ TOS 将 P2P 端口 9030 映射为 10030、节点 REST API 9052 映射为 10196�
 - 上游：https://ergo.chat/
 - 镜像：https://hub.docker.com/r/ergoplatform/ergo
 
-
 ## 仓库文件
 
 - README.md：项目说明与双架构部署说明。
